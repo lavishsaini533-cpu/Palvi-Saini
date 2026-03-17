@@ -1,0 +1,18 @@
+//modulus are independent, reusable piece of code that can be imported or exported between files
+//help in organizing code logically, each module performs a specific fuctionality.
+
+
+//need of modules:
+//1). avoid code duplication
+//2). makes debugging and maintenance easier.
+//3). encouages modular architecture, commonly used in automation frameworks
+
+
+//before ES6: js does not have modular support
+
+//Dynamic import syntax ---> dynamic import('./module.js');
+//Static import syntax ---> static import {greet} from './module.js';
+
+//module caching means:
+//when a module is loaded once, node.js stores it in memory.
+//if you import/require it again, then node returns the cach version instead of loading it again.

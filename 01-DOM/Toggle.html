@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo">Toggle it</p>
+    <button onClick="toggleColor()">Toggle</button>
+    <script>
+        let isPink= false;
+        function toggleColor()  {
+            const e1 = document.getElementById("demo");
+            e1.style.color= isPink ? "blue" : "pink";
+            isPink=!isPink;
+            
+        }
+    </script>
+        
+</body>
+</html>
